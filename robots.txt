@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /works/
+
+Sitemap: https://kazuyahirata.win/sitemap.xml

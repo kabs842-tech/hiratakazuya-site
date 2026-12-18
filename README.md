@@ -18,6 +18,7 @@ works/              … ホームページ作成例（架空の会社・店舗�
   sample.css          作成例ページ上部の「作成例です」バー
   img/                作成例で使っている写真（Unsplash）
 favicon.svg         … ブラウザのタブに出るアイコン
+robots.txt / sitemap.xml … 検索エンジン向けの設定（ドメイン：kazuyahirata.win）
 ```
 
 ## よく変更する箇所
@@ -47,7 +48,9 @@ favicon.svg         … ブラウザのタブに出るアイコン
    - ビルドコマンド: 空欄
    - ビルド出力ディレクトリ: `/`
 4. 「保存してデプロイ」で公開されます（`xxx.pages.dev` のURLが発行されます）。
-5. 独自ドメインは、Pages プロジェクトの「カスタムドメイン」から設定します。
+5. 独自ドメイン（kazuyahirata.win）は、Pages プロジェクトの「カスタムドメイン」から追加します。
+   - ドメインを Cloudflare 以外で買った場合は、先に Cloudflare に「サイトを追加」し、購入先でネームサーバーを Cloudflare 指定のものに変更します（反映に数時間〜最大1日ほどかかります）。
+   - `kazuyahirata.win` と `www.kazuyahirata.win` の両方を追加しておくと、どちらで入力しても表示されます。
 
 以降は GitHub にファイルを更新するたびに、自動でサイトに反映されます。
 
