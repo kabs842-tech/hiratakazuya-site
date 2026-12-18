@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作成例1 中小の工場｜ミナモ製作所（架空）</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sample.css">
+<style>
+:root{--steel:#141c26;--yel:#f5c518;--ink:#1d232b;--mute:#5d6875;--line:#dfe3e8;--bg:#f4f5f7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:#fff;line-height:1.8;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.en{font-family:Oswald,sans-serif;letter-spacing:.08em}
+
+header{position:sticky;top:0;z-index:50;background:rgba(20,28,38,.92);backdrop-filter:blur(6px);color:#fff}
+.hd{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;letter-spacing:.08em}
+.logo i{width:34px;height:34px;background:var(--yel);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.logo small{display:block;font-family:Oswald;font-size:.62rem;letter-spacing:.2em;color:#9fb0c3;font-weight:500}
+nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:.88rem;font-weight:700}
+nav a:hover{color:var(--yel)}
+.hd-cta{display:flex;gap:14px;align-items:center}
+.tel{font-family:Oswald;font-size:1.25rem;line-height:1.1;text-align:right}
+.tel small{display:block;font-family:"Noto Sans JP";font-size:.62rem;color:#9fb0c3}
+.btn{display:inline-flex;align-items:center;gap:.5em;background:var(--yel);color:var(--steel);font-weight:900;padding:.85em 1.7em;border-radius:4px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+@media(max-width:1000px){nav{display:none}}
+@media(max-width:600px){.tel{display:none}.hd .btn{padding:.6em 1em;font-size:.85rem}}
+
+/* hero: full photo */
+.hero{position:relative;color:#fff;min-height:min(760px,92vh);display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,20,28,.92) 0%,rgba(14,20,28,.65) 45%,rgba(14,20,28,.1) 100%),linear-gradient(0deg,rgba(14,20,28,.9) 0%,transparent 40%)}
+.hero .wrap{position:relative;z-index:1}
+.hero-txt{padding:120px 0 60px;max-width:640px}
+.tag{display:inline-block;background:var(--yel);color:var(--steel);font-weight:900;font-size:.8rem;padding:.3em .9em;margin-bottom:1.2em}
+.hero h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.15;font-weight:900;margin:0 0 .45em}
+.hero h1 em{font-style:normal;color:var(--yel)}
+.hero p{color:#d5dde6;margin:0 0 2em;font-size:1.02rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(255,255,255,.2)}
+.stats div{padding:24px 8px;text-align:center;border-right:1px solid rgba(255,255,255,.2)}
+.stats div:last-child{border:0}
+.stats b{display:block;font-family:Oswald;font-size:clamp(1.6rem,4vw,2.6rem);color:var(--yel);line-height:1.1}
+.stats small{font-size:.5em}
+.stats span{font-size:.8rem;color:#d5dde6}
+
+section{padding:100px 0}
+.sh{margin-bottom:48px}
+.sh .en{color:#b98f00;font-size:.95rem;font-weight:700}
+.sh h2{font-size:clamp(1.6rem,3.2vw,2.4rem);margin:.1em 0 0;font-weight:900;line-height:1.35}
+.sh p{color:var(--mute);margin:.8em 0 0;max-width:46em}
+.gray{background:var(--bg)}
+
+/* strengths: alternating photo rows */
+.row{display:grid;grid-template-columns:1.15fr 1fr;gap:0;align-items:stretch;margin-bottom:40px;background:#fff}
+.row:nth-child(even){grid-template-columns:1fr 1.15fr}
+.row:nth-child(even) .ph{order:2}
+.row .ph{min-height:360px;position:relative}
+.row .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.row .tx{padding:48px clamp(24px,4vw,56px);display:flex;flex-direction:column;justify-content:center;border:1px solid var(--line)}
+.row .no{font-family:Oswald;font-size:3.6rem;line-height:1;color:var(--yel)}
+.row h3{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:.3em 0 .5em;line-height:1.45}
+.row p{margin:0;color:var(--mute)}
+@media(max-width:860px){.row,.row:nth-child(even){grid-template-columns:1fr}.row:nth-child(even) .ph{order:0}.row .ph{min-height:240px}}
+
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.case{background:#fff;overflow:hidden}
+.case .ph{aspect-ratio:4/3;overflow:hidden}
+.case .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.case:hover .ph img{transform:scale(1.06)}
+.case .bd{padding:20px 22px 24px}
+.case .mt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.case .mt span{font-size:.72rem;background:var(--bg);border:1px solid var(--line);padding:.15em .7em;font-weight:700}
+.case h3{margin:0 0 .4em;font-size:1.08rem}
+.case dl{margin:0;font-size:.85rem;color:var(--mute);display:grid;grid-template-columns:auto 1fr;gap:2px 12px}
+.case dt{font-weight:700;color:var(--ink)}
+.case dd{margin:0}
+@media(max-width:860px){.cases{grid-template-columns:1fr}}
+
+/* equipment */
+.eqw{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:stretch}
+.eqw .ph{position:relative;min-height:320px}
+.eqw .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.eqw .ph span{position:absolute;left:0;bottom:0;background:var(--yel);color:var(--steel);font-weight:900;font-size:.85rem;padding:.5em 1.2em}
+.eq{width:100%;border-collapse:collapse;background:#fff;font-size:.93rem}
+.eq th,.eq td{padding:14px 16px;border-bottom:1px solid var(--line);text-align:left}
+.eq thead th{background:var(--steel);color:#fff}
+.eq td:last-child{text-align:right;font-family:Oswald;font-size:1.05rem}
+.scroll{overflow-x:auto}
+@media(max-width:860px){.eqw{grid-template-columns:1fr}.eqw .ph{min-height:220px}}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:0;margin:0}
+.flow li{list-style:none;background:#fff;border-top:4px solid var(--yel);padding:26px 22px}
+.flow b{font-family:Oswald;color:#b98f00;font-size:.9rem;display:block}
+.flow h3{margin:.2em 0 .4em;font-size:1.05rem}
+.flow p{margin:0;font-size:.86rem;color:var(--mute)}
+@media(max-width:860px){.flow{grid-template-columns:1fr}}
+
+/* photo band (recruit / contact) */
+.band{position:relative;color:#fff;overflow:hidden}
+.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,20,28,.9),rgba(14,20,28,.45))}
+.band .wrap{position:relative;z-index:1}
+.recruit .wrap{padding:30px 0;max-width:1180px}
+.recruit .en{color:var(--yel);font-weight:700}
+.recruit h2{font-size:clamp(1.7rem,3.6vw,2.8rem);margin:.1em 0 .4em;font-weight:900;line-height:1.35}
+.recruit p{margin:0 0 1.8em;max-width:32em;color:#d5dde6}
+.contact{text-align:center}
+.contact::after{background:rgba(14,20,28,.82)}
+.contact h2{font-size:clamp(1.7rem,3.4vw,2.6rem);margin:0 0 .4em;font-weight:900}
+.contact p{color:#d5dde6;margin:0 0 32px}
+.cbox{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;max-width:820px;margin:auto}
+.cbox a{display:block;border:2px solid rgba(255,255,255,.35);padding:28px 20px;background:rgba(14,20,28,.4)}
+.cbox b{display:block;font-family:Oswald;font-size:2rem;color:var(--yel);line-height:1.2}
+.cbox span{font-size:.85rem;color:#d5dde6}
+.cbox .main{background:var(--yel);color:var(--steel);border-color:var(--yel)}
+.cbox .main b{color:var(--steel);font-family:"Noto Sans JP";font-weight:900;font-size:1.3rem;padding:.25em 0}
+.cbox .main span{color:var(--steel)}
+@media(max-width:600px){.cbox{grid-template-columns:1fr}}
+
+footer{background:#0b1118;color:#8796a7;font-size:.82rem;padding:32px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+
+<div class="sample-bar">
+  <span>これはホームページの<b>作成例</b>です（会社名・内容はすべて架空です／写真：Unsplash）</span>
+  <a href="../index.html#works">← 平田和也のサイトに戻る</a>
+</div>
+
+<header>
+  <div class="wrap hd">
+    <a href="#" class="logo"><i></i><span>ミナモ製作所<small>MINAMO WORKS</small></span></a>
+    <nav><ul><li><a href="#strength">強み</a></li><li><a href="#cases">加工事例</a></li><li><a href="#equipment">設備一覧</a></li><li><a href="#flow">ご依頼の流れ</a></li><li><a href="#recruit">採用情報</a></li></ul></nav>
+    <div class="hd-cta"><div class="tel">0000-00-0000<small>平日 8:00〜17:00</small></div><a href="#contact" class="btn">図面で見積依頼</a></div>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <img src="img/f-hero.jpg" alt="火花を散らしながら金属を加工する職人">
+  <div class="wrap">
+    <div class="hero-txt">
+      <span class="tag">金属部品の切削加工・試作</span>
+      <h1>図面1枚、<br><em>部品1個</em>から。</h1>
+      <p>アルミ・ステンレス・鉄の精密切削加工を、試作から小ロット量産まで。<br>設計の段階からご相談いただければ、加工しやすくコストを抑えた形をご提案します。</p>
+      <div class="btns"><a href="#contact" class="btn">図面を送って見積依頼 →</a><a href="#cases" class="btn ghost">加工事例を見る</a></div>
+    </div>
+    <div class="stats">
+      <div><b>1<small>個〜</small></b><span>小ロット対応</span></div>
+      <div><b>±0.01<small>mm</small></b><span>加工精度</span></div>
+      <div><b>最短3<small>日</small></b><span>試作品の納期</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="strength">
+  <div class="wrap">
+    <div class="sh"><div class="en">STRENGTH</div><h2>ミナモ製作所が選ばれる3つの理由</h2></div>
+    <div class="row">
+      <div class="ph"><img src="img/f-operator.jpg" alt="機械を操作するオペレーター" loading="lazy"></div>
+      <div class="tx"><span class="no">01</span><h3>試作・小ロットに強い</h3><p>1個からの試作も歓迎です。量産前の評価用部品や、治具・設備部品の単品加工もお任せください。</p></div>
+    </div>
+    <div class="row">
+      <div class="ph"><img src="img/f-machine.jpg" alt="工作機械の内部" loading="lazy"></div>
+      <div class="tx"><span class="no">02</span><h3>一貫生産で短納期</h3><p>材料手配から切削・仕上げ・検査まで社内で一貫対応。工程間の待ちを減らし、急ぎのご依頼にも対応します。</p></div>
+    </div>
+    <div class="row">
+      <div class="ph"><img src="img/f-tools.jpg" alt="整然と並ぶ工具" loading="lazy"></div>
+      <div class="tx"><span class="no">03</span><h3>設計段階からご提案</h3><p>「この形状で加工できる？」という段階からご相談ください。加工しやすい形やコストを抑える方法をご提案します。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="cases" class="gray">
+  <div class="wrap">
+    <div class="sh"><div class="en">CASE STUDY</div><h2>加工事例</h2><p>材質・数量・納期の目安を掲載しています。似た部品があれば、お気軽にお問い合わせください。</p></div>
+    <div class="cases">
+      <div class="case"><div class="ph"><img src="img/f-motor.jpg" alt="産業機械の部品" loading="lazy"></div><div class="bd"><div class="mt"><span>アルミ A5052</span><span>マシニング</span></div><h3>産業機械用 取付ブラケット</h3><dl><dt>数量</dt><dd>50個</dd><dt>納期</dt><dd>約1週間</dd></dl></div></div>
+      <div class="case"><div class="ph"><img src="img/f-panel.jpg" alt="機械部品" loading="lazy" style="object-position:center 30%"></div><div class="bd"><div class="mt"><span>SUS304</span><span>旋盤加工</span></div><h3>食品機械用 段付きシャフト</h3><dl><dt>数量</dt><dd>1個（試作）</dd><dt>納期</dt><dd>3日</dd></dl></div></div>
+      <div class="case"><div class="ph"><img src="img/f-weld.jpg" alt="溶接・加工の様子" loading="lazy"></div><div class="bd"><div class="mt"><span>S45C</span><span>旋盤＋マシニング</span></div><h3>搬送装置用 フランジ</h3><dl><dt>数量</dt><dd>200個</dd><dt>納期</dt><dd>約2週間</dd></dl></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="equipment">
+  <div class="wrap">
+    <div class="sh"><div class="en">EQUIPMENT</div><h2>主要設備一覧</h2><p>加工できる大きさの目安として、主な設備を掲載しています。</p></div>
+    <div class="eqw">
+      <div class="ph"><img src="img/f-hero.jpg" alt="工場での加工の様子" loading="lazy" style="object-position:30% center"><span>工場見学 随時受付中</span></div>
+      <div class="scroll">
+        <table class="eq">
+          <thead><tr><th>設備名</th><th>仕様・加工範囲</th><th>台数</th></tr></thead>
+          <tbody>
+            <tr><td>立形マシニングセンタ</td><td>X800 × Y500 × Z500mm</td><td>3</td></tr>
+            <tr><td>5軸マシニングセンタ</td><td>テーブル径 φ400mm</td><td>1</td></tr>
+            <tr><td>CNC旋盤</td><td>最大加工径 φ300mm</td><td>4</td></tr>
+            <tr><td>ワイヤー放電加工機</td><td>X400 × Y300mm</td><td>1</td></tr>
+            <tr><td>三次元測定機</td><td>700 × 700 × 600mm</td><td>1</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="flow" class="gray">
+  <div class="wrap">
+    <div class="sh"><div class="en">FLOW</div><h2>ご依頼の流れ</h2></div>
+    <ol class="flow">
+      <li><b>STEP 01</b><h3>図面を送る</h3><p>フォームまたはメールで図面（PDF・DXF・手書きも可）をお送りください。</p></li>
+      <li><b>STEP 02</b><h3>お見積り</h3><p>原則2営業日以内に、価格と納期をご回答します。</p></li>
+      <li><b>STEP 03</b><h3>加工・検査</h3><p>ご注文後に加工し、測定機で寸法を確認します。</p></li>
+      <li><b>STEP 04</b><h3>納品</h3><p>検査成績書を添えて納品します。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="recruit" class="band recruit">
+  <img src="img/f-worker.jpg" alt="ヘルメットをかぶって作業するスタッフ" loading="lazy" style="object-position:70% center">
+  <div class="wrap">
+    <div class="en">RECRUIT</div>
+    <h2>ものづくりの仲間を<br>募集しています。</h2>
+    <p>未経験から機械オペレーターを目指せます。先輩がマンツーマンで指導します。まずは工場見学からどうぞ。</p>
+    <a href="#contact" class="btn">採用情報を見る →</a>
+  </div>
+</section>
+
+<section id="contact" class="band contact">
+  <img src="img/f-weld.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <h2>お見積り・ご相談は無料です</h2>
+    <p>図面がなくても、現物やスケッチからのご相談も承ります。</p>
+    <div class="cbox">
+      <a href="#" class="main"><b>図面を送って見積依頼 →</b><span>24時間受付・2営業日以内にご回答</span></a>
+      <a href="#"><b>0000-00-0000</b><span>平日 8:00〜17:00</span></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>有限会社ミナモ製作所（架空）　〒000-0000 静岡県〇〇市〇〇町1-2-3</span><span>© MINAMO WORKS</span></div></footer>
+</body>
+</html>

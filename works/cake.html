@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作成例2 ケーキ屋さん｜パティスリー こもれび（架空）</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Noto+Sans+JP:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sample.css">
+<style>
+:root{--pink:#e0707f;--pink2:#fbe7ea;--choco:#3f2621;--cream:#fffaf6;--mute:#7a625c;--line:#efdcd7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font-family:"Noto Sans JP",sans-serif;color:var(--choco);background:var(--cream);line-height:1.9;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.it{font-family:"Cormorant Garamond",serif;font-style:italic}
+
+header{position:sticky;top:0;z-index:50;background:rgba(255,250,246,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{line-height:1.2;text-align:center}
+.logo .it{font-size:1.5rem;color:var(--pink)}
+.logo small{display:block;font-family:"Shippori Mincho";font-size:.72rem;letter-spacing:.3em}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:.88rem}
+nav a:hover{color:var(--pink)}
+.btn{display:inline-block;background:var(--pink);color:#fff;padding:.75em 1.8em;border-radius:999px;font-weight:500;font-size:.92rem;transition:background .2s}
+.btn:hover{background:#c95a6a}
+.btn.line{background:transparent;color:var(--choco);border:1px solid var(--choco)}
+.btn.white{background:#fff;color:var(--choco)}
+@media(max-width:900px){nav{display:none}}
+
+/* hero: split, big photo */
+.hero{display:grid;grid-template-columns:1fr 1.15fr;min-height:min(720px,88vh);background:var(--pink2)}
+.hero .tx{display:flex;flex-direction:column;justify-content:center;padding:60px clamp(24px,6vw,90px)}
+.hero .it{color:var(--pink);font-size:1.3rem;margin-bottom:.6em}
+.hero h1{font-family:"Shippori Mincho";font-size:clamp(2rem,4.2vw,3.4rem);line-height:1.55;margin:0 0 .6em;font-weight:700;letter-spacing:.08em}
+.hero p{color:var(--mute);margin:0 0 2em}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ph{position:relative;min-height:420px}
+.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+.hero .badge{position:absolute;left:-60px;bottom:60px;width:150px;height:150px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center;line-height:1.4;box-shadow:0 14px 30px rgba(63,38,33,.15);z-index:2;font-family:"Shippori Mincho";font-weight:700}
+.hero .badge .it{display:block;font-size:1rem;margin:0}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero .ph{min-height:62vh;order:-1}.hero .tx{text-align:center;padding:48px 24px 56px}.hero .btns{justify-content:center}.hero .badge{left:auto;right:16px;bottom:-40px;width:116px;height:116px;font-size:.85rem}}
+
+section{padding:110px 0}
+.sh{text-align:center;margin-bottom:52px}
+.sh .it{color:var(--pink);font-size:1.5rem;line-height:1}
+.sh h2{font-family:"Shippori Mincho";font-size:clamp(1.5rem,2.8vw,2.1rem);margin:.3em 0 0;letter-spacing:.15em;font-weight:700}
+.sh p{color:var(--mute);margin:1em auto 0;max-width:36em}
+
+/* concept: overlapping photos */
+.concept{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}
+.pics{position:relative;padding-bottom:18%}
+.pics .a{width:82%;aspect-ratio:3/2;object-fit:cover;border-radius:6px}
+.pics .b{position:absolute;right:0;bottom:0;width:46%;aspect-ratio:4/5;object-fit:cover;border:8px solid var(--cream);border-radius:6px}
+.concept h3{font-family:"Shippori Mincho";font-size:clamp(1.35rem,2.4vw,1.8rem);line-height:1.75;margin:0 0 1em}
+.concept p{color:var(--mute);margin:0 0 1em}
+@media(max-width:860px){.concept{grid-template-columns:1fr;gap:40px}}
+
+/* menu */
+.menu{background:#fff}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:40px}
+.tabs button{font:inherit;font-size:.9rem;background:transparent;border:1px solid var(--line);color:var(--choco);padding:.5em 1.4em;border-radius:999px;cursor:pointer;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--choco);color:#fff;border-color:var(--choco)}
+.items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.item .ph{aspect-ratio:4/5;overflow:hidden;border-radius:6px;margin-bottom:16px;position:relative}
+.item .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.item:hover .ph img{transform:scale(1.05)}
+.item .new{position:absolute;top:14px;left:14px;font-size:.75rem;background:var(--pink);color:#fff;border-radius:999px;padding:.1em .9em}
+.item .row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.item h3{font-family:"Shippori Mincho";font-size:1.12rem;margin:0;line-height:1.5}
+.item .pr{font-size:1.05rem;white-space:nowrap}
+.item .pr small{font-size:.7rem}
+.item p{margin:.3em 0 0;font-size:.86rem;color:var(--mute);line-height:1.7}
+@media(max-width:900px){.items{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.items{grid-template-columns:1fr}}
+
+/* order: full-bleed photo */
+.order{position:relative;overflow:hidden;color:#fff;padding:0}
+.order>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.order::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(63,38,33,.85),rgba(63,38,33,.2))}
+.order .wrap{position:relative;z-index:1;padding:120px 0}
+.order .it{color:#f6b8c1;font-size:1.4rem}
+.order h2{font-family:"Shippori Mincho";font-size:clamp(1.6rem,3.2vw,2.4rem);margin:.2em 0 .5em;letter-spacing:.08em;line-height:1.6}
+.order p{margin:0 0 2em;max-width:30em;color:#f3e6e2}
+.order ul{list-style:none;padding:0;margin:0 0 2em;display:flex;flex-wrap:wrap;gap:10px}
+.order li{border:1px solid rgba(255,255,255,.5);border-radius:999px;padding:.2em 1em;font-size:.85rem}
+
+/* shop info */
+.info{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.info .ph img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px}
+.info dl{margin:0}
+.info dl div{display:grid;grid-template-columns:7em 1fr;padding:15px 0;border-bottom:1px dashed var(--line)}
+.info dt{font-family:"Shippori Mincho";font-weight:700}
+.info dd{margin:0;color:var(--mute)}
+@media(max-width:820px){.info{grid-template-columns:1fr}}
+
+/* instagram */
+.insta{background:var(--pink2);text-align:center}
+.grid6{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:0 0 36px}
+.grid6 img{width:100%;aspect-ratio:1;object-fit:cover;transition:opacity .3s}
+.grid6 img:hover{opacity:.8}
+@media(max-width:700px){.grid6{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+footer{background:var(--choco);color:#e4d3ce;text-align:center;padding:44px 0;font-size:.82rem}
+footer .it{font-size:1.5rem;color:#f6b8c1}
+</style>
+</head>
+<body>
+
+<div class="sample-bar">
+  <span>これはホームページの<b>作成例</b>です（店名・内容はすべて架空です／写真：Unsplash）</span>
+  <a href="../index.html#works">← 平田和也のサイトに戻る</a>
+</div>
+
+<header>
+  <div class="wrap hd">
+    <a href="#" class="logo"><span class="it">Pâtisserie Komorebi</span><small>パティスリー こもれび</small></a>
+    <nav><ul><li><a href="#concept">こだわり</a></li><li><a href="#menu">メニュー</a></li><li><a href="#order">ホールケーキ予約</a></li><li><a href="#shop">店舗情報</a></li></ul></nav>
+    <a href="#order" class="btn">ご予約</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="tx">
+    <span class="it">Seasonal sweets, made every morning.</span>
+    <h1>毎朝、<br>いちばん新しい<br>おいしさを。</h1>
+    <p>旬の果実と、牧場直送の生クリーム。<br>小さなお店で、ひとつずつ手づくりしています。</p>
+    <div class="btns"><a href="#menu" class="btn">メニューを見る</a><a href="#order" class="btn line">ホールケーキのご予約</a></div>
+  </div>
+  <div class="ph">
+    <img src="img/c-hero.jpg" alt="ベリーをのせたケーキ">
+    <div class="badge"><span><span class="it">since 2026</span>毎朝<br>焼きたて</span></div>
+  </div>
+</section>
+
+<section id="concept">
+  <div class="wrap concept">
+    <div class="pics">
+      <img class="a" src="img/c-case.jpg" alt="ショーケースに並ぶ焼き菓子" loading="lazy">
+      <img class="b" src="img/c-short.jpg" alt="いちごのケーキ" loading="lazy">
+    </div>
+    <div>
+      <div class="sh" style="text-align:left;margin-bottom:24px"><span class="it">Concept</span><h2>こだわり</h2></div>
+      <h3>素材がおいしい季節に、<br>素材がおいしいお菓子を。</h3>
+      <p>私たちのケーキは、その季節にいちばんおいしい果物が主役です。春はいちご、夏は桃、秋は栗。旬にあわせてショーケースの顔ぶれが変わります。</p>
+      <p>甘さはひかえめに、素材の味がしっかり伝わるように。お子さまからご年配の方まで、安心して楽しめるケーキをお届けします。</p>
+    </div>
+  </div>
+</section>
+
+<section id="menu" class="menu">
+  <div class="wrap">
+    <div class="sh"><span class="it">Menu</span><h2>メニュー</h2><p>価格はすべて税込です。日によって品切れの場合がございます。</p></div>
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" data-k="all">すべて</button>
+      <button role="tab" aria-selected="false" data-k="season">季節限定</button>
+      <button role="tab" aria-selected="false" data-k="regular">定番</button>
+    </div>
+    <div class="items" id="items"></div>
+  </div>
+</section>
+
+<section id="order" class="order">
+  <img src="img/c-tier.jpg" alt="ベリーを飾ったデコレーションケーキ" loading="lazy">
+  <div class="wrap">
+    <span class="it">Order cake</span>
+    <h2>誕生日・記念日に、<br>特別なホールケーキを。</h2>
+    <p>4号（4〜6名様）から承ります。ご希望日の3日前までにご予約ください。</p>
+    <ul><li>メッセージプレート無料</li><li>キャンドル付き</li><li>アレルギーのご相談可</li></ul>
+    <a href="#" class="btn white">ネットで予約する →</a>
+  </div>
+</section>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="sh"><span class="it">Shop</span><h2>店舗情報</h2></div>
+    <div class="info">
+      <div class="ph"><img src="img/c-shop.jpg" alt="店内の様子" loading="lazy"></div>
+      <dl>
+        <div><dt>店名</dt><dd>パティスリー こもれび（架空）</dd></div>
+        <div><dt>住所</dt><dd>〒000-0000 静岡県〇〇市〇〇町1-2-3</dd></div>
+        <div><dt>電話</dt><dd>0000-00-0000</dd></div>
+        <div><dt>営業時間</dt><dd>10:00〜19:00（売り切れ次第終了）</dd></div>
+        <div><dt>定休日</dt><dd>毎週火曜日・第3水曜日</dd></div>
+        <div><dt>駐車場</dt><dd>店舗前に5台</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="insta">
+  <div class="wrap">
+    <div class="sh"><span class="it">Instagram</span><h2>今日のショーケース</h2><p>その日のケーキや、新作のお知らせはInstagramで発信しています。</p></div>
+    <div class="grid6">
+      <img src="img/c-i1.jpg" alt="" loading="lazy"><img src="img/c-i2.jpg" alt="" loading="lazy"><img src="img/c-i3.jpg" alt="" loading="lazy">
+      <img src="img/c-i4.jpg" alt="" loading="lazy"><img src="img/c-i5.jpg" alt="" loading="lazy"><img src="img/c-birthday.jpg" alt="" loading="lazy">
+    </div>
+    <a href="#" class="btn">Instagramをフォロー</a>
+  </div>
+</section>
+
+<footer><span class="it">Pâtisserie Komorebi</span><br>© Pâtisserie Komorebi（架空の店舗です）</footer>
+
+<script>
+{
+  const items = [
+    { k: 'season', img: 'c-short', name: '朝採れいちごのケーキ', d: 'ふんわりスポンジと、甘さひかえめの生クリーム。', p: 520, isNew: true },
+    { k: 'season', img: 'c-verrine', name: 'いちごのヴェリーヌ', d: 'グラスに重ねた、いちごとミルクのムース。', p: 480, isNew: true },
+    { k: 'regular', img: 'c-tiramisu', name: 'ティラミス', d: 'マスカルポーネとエスプレッソの定番。', p: 500 },
+    { k: 'regular', img: 'c-foret', name: 'フォレノワール', d: 'チョコとさくらんぼの、大人のケーキ。', p: 580 },
+    { k: 'regular', img: 'c-choco', name: '濃厚ガトーショコラ', d: 'しっとり濃厚。冷やしても常温でも。', p: 480 },
+    { k: 'season', img: 'c-cupcake', name: 'いちごのカップケーキ', d: '手土産にぴったりの、かわいいサイズ。', p: 380, isNew: true }
+  ];
+  const box = document.getElementById('items');
+  const render = (k) => {
+    box.innerHTML = items.filter(i => k === 'all' || i.k === k).map(i =>
+      `<div class="item"><div class="ph"><img src="img/${i.img}.jpg" alt="${i.name}" loading="lazy">` +
+      (i.isNew ? '<span class="new">季節限定</span>' : '') +
+      `</div><div class="row"><h3>${i.name}</h3><span class="pr">¥${i.p.toLocaleString()}<small>（税込）</small></span></div><p>${i.d}</p></div>`
+    ).join('');
+  };
+  document.querySelectorAll('.tabs button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-selected', x === b));
+    render(b.dataset.k);
+  }));
+  render('all');
+}
+</script>
+</body>
+</html>

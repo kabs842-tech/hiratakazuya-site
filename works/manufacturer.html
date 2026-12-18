@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>作成例3 製造業｜ルミナ精工（架空）</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="sample.css">
+<style>
+:root{--navy:#0a2550;--blue:#1456b8;--cyan:#12b3c9;--ink:#1a2233;--mute:#5f6b7d;--line:#e3e8ef;--bg:#f5f7fa}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font-family:"Noto Sans JP",sans-serif;color:var(--ink);background:#fff;line-height:1.8;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+.en{font-family:Inter,sans-serif}
+
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:74px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo svg{width:34px}
+.logo b{font-family:Inter;font-weight:800;letter-spacing:.12em;font-size:1.05rem;display:block;line-height:1.1}
+.logo small{font-size:.68rem;color:var(--mute)}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:.88rem;font-weight:500}
+nav a:hover{color:var(--blue)}
+.hd-r{display:flex;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:.5em;background:var(--blue);color:#fff;font-weight:700;font-size:.88rem;padding:.75em 1.4em;border-radius:6px;transition:background .2s}
+.btn:hover{background:var(--navy)}
+.btn.sub{background:#fff;color:var(--blue);border:1px solid var(--blue)}
+.btn.sub:hover{background:#eef4fd}
+@media(max-width:1020px){nav{display:none}}
+@media(max-width:560px){.hd-r .sub{display:none}}
+
+.hero{color:#fff;position:relative;overflow:hidden;background:var(--navy)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(10,37,80,.95) 0%,rgba(10,37,80,.75) 45%,rgba(10,37,80,.15) 100%)}
+.hero .wrap{display:flex;align-items:center;min-height:min(680px,86vh);padding:80px 0 150px;position:relative;z-index:1}
+.hero .wrap>div{max-width:600px}
+.hero .lbl{font-family:Inter;font-weight:700;color:var(--cyan);letter-spacing:.18em;font-size:.85rem}
+.hero h1{font-size:clamp(2rem,4.4vw,3.5rem);line-height:1.35;margin:.4em 0 .5em;font-weight:700}
+.hero p{color:#c9d6ea;margin:0 0 2em;max-width:32em}
+.hero .btns{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn{background:#fff;color:var(--navy)}
+.hero .btn.sub{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+@media(max-width:860px){.hero .wrap{min-height:0;padding:70px 0 100px}.hero::after{background:rgba(10,37,80,.78)}}
+
+.num{background:#fff;margin-top:-1px;position:relative;z-index:2}
+.num .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;transform:translateY(-50%);background:#fff;border-radius:12px;box-shadow:0 14px 40px rgba(10,37,80,.12)}
+.num div{padding:28px 16px;text-align:center;border-right:1px solid var(--line)}
+.num div:last-child{border:0}
+.num b{display:block;font-family:Inter;font-weight:800;font-size:clamp(1.7rem,3.4vw,2.6rem);color:var(--blue);line-height:1.1}
+.num b small{font-size:.45em;margin-left:2px}
+.num span{font-size:.82rem;color:var(--mute)}
+@media(max-width:760px){.num .wrap{grid-template-columns:repeat(2,minmax(0,1fr));transform:translateY(-24px)}.num div:nth-child(2){border-right:0}.num div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+section{padding:90px 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:40px}
+.sh .en{font-weight:800;color:var(--blue);letter-spacing:.16em;font-size:.85rem}
+.sh h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.2em 0 0;line-height:1.35}
+.sh p{color:var(--mute);margin:.6em 0 0;max-width:40em}
+.more{color:var(--blue);font-weight:700;font-size:.9rem}
+
+.filter{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filter button{font:inherit;font-size:.88rem;font-weight:500;padding:.5em 1.2em;min-height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.filter button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.prods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.prod{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.prod:hover{box-shadow:0 12px 30px rgba(10,37,80,.1);transform:translateY(-3px)}
+.prod .ph{aspect-ratio:16/10;overflow:hidden;background:var(--bg)}
+.prod .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.prod:hover .ph img{transform:scale(1.05)}
+.prod .bd{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.prod .cat{font-size:.72rem;font-weight:700;color:var(--cyan);letter-spacing:.06em}
+.prod h3{margin:.2em 0 .4em;font-size:1.08rem}
+.prod p{margin:0 0 1em;font-size:.87rem;color:var(--mute);flex:1}
+.prod .acts{display:flex;gap:14px;font-size:.82rem;font-weight:700;color:var(--blue)}
+@media(max-width:900px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.prods{grid-template-columns:1fr}}
+
+.tech{background:var(--bg)}
+.tech-g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tech-g article{background:#fff;border-radius:12px;overflow:hidden}
+.tech-g article img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.tech-g .tx{padding:26px 28px 30px}
+.tech-g .ic{width:52px;height:52px;border-radius:12px;background:#e8f1fc;color:var(--blue);display:grid;place-items:center;margin-bottom:16px}
+.tech-g .ic svg{width:28px}
+.tech-g h3{margin:0 0 .5em;font-size:1.1rem}
+.tech-g p{margin:0;color:var(--mute);font-size:.9rem}
+.certs{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.certs span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:.6em 1.2em;font-size:.85rem;font-weight:700}
+.certs span b{font-family:Inter;color:var(--blue);margin-right:.4em}
+@media(max-width:860px){.tech-g{grid-template-columns:1fr}}
+
+.dl{position:relative;overflow:hidden;background:var(--navy);color:#fff;border-radius:16px;padding:56px 48px;display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
+.dl>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.35}
+.dl>*:not(img){position:relative}
+.dl h2{margin:0 0 .3em;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.dl p{margin:0;color:#c9d6ea;font-size:.92rem}
+.dl .btns{display:flex;flex-wrap:wrap;gap:10px}
+.dl .btn{background:var(--cyan)}
+.dl .btn.sub{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+@media(max-width:860px){.dl{grid-template-columns:1fr;padding:34px 26px}}
+
+.news{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.news li{display:grid;grid-template-columns:7.5em 7em 1fr;gap:14px;align-items:center;padding:18px 4px;border-bottom:1px solid var(--line);font-size:.93rem}
+.news time{font-family:Inter;color:var(--mute);font-size:.85rem}
+.news .k{font-size:.72rem;font-weight:700;text-align:center;border-radius:4px;padding:.2em 0;background:#e8f1fc;color:var(--blue)}
+.news .k.r{background:#e2f6f8;color:#0b8a9b}
+@media(max-width:600px){.news li{grid-template-columns:auto auto;gap:6px 12px}.news li a{grid-column:1/-1}}
+
+.rec{position:relative;overflow:hidden;background:var(--navy);color:#fff;padding:130px 0}
+.rec>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rec::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,37,80,.92),rgba(10,37,80,.35))}
+.rec .wrap{position:relative;z-index:1}
+.rec .wrap{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center}
+.rec h2{font-size:clamp(1.5rem,3vw,2.2rem);margin:.2em 0 .3em}
+.rec p{margin:0;color:#d9e6f7}
+.rec .btn{background:#fff;color:var(--navy)}
+@media(max-width:760px){.rec .wrap{grid-template-columns:1fr}}
+
+footer{background:#081b3a;color:#9fb0c8;font-size:.85rem;padding:56px 0 28px}
+.ft{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,1fr));gap:28px;margin-bottom:36px}
+.ft h4{color:#fff;margin:0 0 .8em;font-size:.9rem}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.ft .logo b{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:.78rem}
+@media(max-width:760px){.ft{grid-template-columns:repeat(2,minmax(0,1fr))}.ft>div:first-child{grid-column:1/-1}}
+</style>
+</head>
+<body>
+
+<div class="sample-bar">
+  <span>これはホームページの<b>作成例</b>です（会社名・製品・数値はすべて架空です／写真：Unsplash）</span>
+  <a href="../index.html#works">← 平田和也のサイトに戻る</a>
+</div>
+
+
+
+<header>
+  <div class="wrap hd">
+    <a href="#" class="logo"><svg viewBox="0 0 40 40"><path d="M20 2l16 9v18l-16 9-16-9V11z" fill="#1456b8"/><path d="M20 10l9 5v10l-9 5-9-5V15z" fill="#12b3c9"/></svg><span><b>LUMINA</b><small>株式会社ルミナ精工</small></span></a>
+    <nav><ul><li><a href="#products">製品情報</a></li><li><a href="#tech">技術・品質</a></li><li><a href="#news">ニュース</a></li><li><a href="#">会社情報</a></li><li><a href="#recruit">採用情報</a></li></ul></nav>
+    <div class="hd-r"><a href="#download" class="btn sub">資料ダウンロード</a><a href="#" class="btn">お問い合わせ</a></div>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <img src="img/m-hero.jpg" alt="工場で稼働する産業用ロボット">
+  <div class="wrap">
+    <div>
+      <div class="lbl">PRECISION FOR THE NEXT</div>
+      <h1>見えない精度が、<br>世界のものづくりを<br>支えている。</h1>
+      <p>ルミナ精工は、産業用センサー・モーター・制御機器を開発・製造するメーカーです。工場の自動化から医療機器まで、確かな品質でお応えします。</p>
+      <div class="btns"><a href="#products" class="btn">製品を探す →</a><a href="#download" class="btn sub">総合カタログ</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="num">
+  <div class="wrap">
+    <div><b>1968<small>年</small></b><span>創業</span></div>
+    <div><b>1,200<small>種+</small></b><span>製品ラインアップ</span></div>
+    <div><b>32<small>か国</small></b><span>製品の採用国</span></div>
+    <div><b>99.9<small>%</small></b><span>出荷品質（良品率）</span></div>
+  </div>
+</div>
+
+<section id="products" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh"><div><div class="en">PRODUCTS</div><h2>製品情報</h2><p>カテゴリから製品を探せます。各製品の仕様書・CADデータをダウンロードいただけます。</p></div><a href="#" class="more">製品一覧を見る →</a></div>
+    <div class="filter" id="filter"></div>
+    <div class="prods" id="prods"></div>
+  </div>
+</section>
+
+<section id="tech" class="tech">
+  <div class="wrap">
+    <div class="sh"><div><div class="en">TECHNOLOGY &amp; QUALITY</div><h2>技術・品質</h2><p>設計から量産まで、一貫した体制で高い品質を実現しています。</p></div></div>
+    <div class="tech-g">
+      <article><img src="img/m-car.jpg" alt="ロボットが並ぶ生産ライン" loading="lazy"><div class="tx"><h3>自動化された生産ライン</h3><p>自社開発の加工・組立ラインで、微細な部品も安定して量産します。</p></div></article>
+      <article><img src="img/m-lab.jpg" alt="開発ラボで作業するエンジニア" loading="lazy"><div class="tx"><h3>カスタム設計対応</h3><p>標準品で合わない場合も、用途に合わせた特注設計をご提案します。</p></div></article>
+      <article><img src="img/m-qa.jpg" alt="品質検査を行うスタッフ" loading="lazy"><div class="tx"><h3>全数検査の品質保証</h3><p>出荷前に全数の電気特性検査を実施し、トレーサビリティを確保しています。</p></div></article>
+    </div>
+    <div class="certs"><span><b>ISO 9001</b>品質マネジメント</span><span><b>ISO 14001</b>環境マネジメント</span></div>
+  </div>
+</section>
+
+<section id="download" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="dl">
+      <img src="img/m-pcb.jpg" alt="" loading="lazy">
+      <div><h2>総合カタログ・技術資料</h2><p>全製品の仕様をまとめた総合カタログ（PDF）や、CADデータを無料でダウンロードいただけます。</p></div>
+      <div class="btns"><a href="#" class="btn">カタログをダウンロード</a><a href="#" class="btn sub">CADデータ</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <div class="sh"><div><div class="en">NEWS</div><h2>ニュース</h2></div><a href="#" class="more">一覧を見る →</a></div>
+    <ul class="news">
+      <li><time>2026.12.01</time><span class="k">製品</span><a href="#">小型ブラシレスモーター「LM-20」シリーズを発売しました</a></li>
+      <li><time>2026.11.15</time><span class="k r">お知らせ</span><a href="#">年末年始休業のお知らせ</a></li>
+      <li><time>2026.10.20</time><span class="k">展示会</span><a href="#">産業機器展示会に出展しました</a></li>
+    </ul>
+  </div>
+</section>
+
+<section id="recruit" class="rec">
+  <img src="img/m-team.jpg" alt="ラボで話し合うエンジニア" loading="lazy">
+  <div class="wrap">
+    <div><div class="en" style="font-weight:800;letter-spacing:.16em;font-size:.85rem;color:#a8e6ef">RECRUIT</div><h2>精度で、未来をつくる仲間へ。</h2><p>開発・生産技術・品質保証など、さまざまな職種で新卒・中途採用を行っています。</p></div>
+    <a href="#" class="btn">採用サイトへ →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><a href="#" class="logo"><svg viewBox="0 0 40 40" width="34"><path d="M20 2l16 9v18l-16 9-16-9V11z" fill="#1456b8"/><path d="M20 10l9 5v10l-9 5-9-5V15z" fill="#12b3c9"/></svg><span><b>LUMINA</b><small>株式会社ルミナ精工（架空）</small></span></a><p>〒000-0000 静岡県〇〇市〇〇町1-2-3<br>TEL 0000-00-0000</p></div>
+      <div><h4>製品情報</h4><ul><li>センサー</li><li>モーター</li><li>制御機器</li></ul></div>
+      <div><h4>企業情報</h4><ul><li>会社概要</li><li>技術・品質</li><li>沿革</li></ul></div>
+      <div><h4>サポート</h4><ul><li>お問い合わせ</li><li>カタログ</li><li>採用情報</li></ul></div>
+    </div>
+    <div class="copy">© LUMINA SEIKO Co., Ltd.（架空の企業です）</div>
+  </div>
+</footer>
+
+<script>
+{
+  const cats = ['すべて', 'センサー', 'モーター', '制御機器'];
+  const prods = [
+    { c: 'センサー', i: 'm-pcb', n: '光電センサー LS-100', d: '検出距離最大10m。工場ラインでの物体検出に。' },
+    { c: 'モーター', i: 'm-motor', n: '産業用ブラシレスモーター LM-20', d: '静音・長寿命。医療機器や搬送装置に最適です。' },
+    { c: '制御機器', i: 'm-panel', n: 'モーションコントローラ MC-8', d: '最大8軸を同期制御。設定ソフトも無償提供。' },
+    { c: 'センサー', i: 'm-screen', n: '計測センサーユニット PS-30', d: '測定データを画面で確認。生産ラインの見える化に。' },
+    { c: 'モーター', i: 'm-car', n: 'ロボット用サーボモーター SM-42', d: '自動車工場のロボットにも採用。高精度な位置決め。' },
+    { c: '制御機器', i: 'm-cad', n: '設計支援ソフト LUMINA Design', d: '当社製品のCADデータと連携し、設計をスムーズに。' }
+  ];
+  const f = document.getElementById('filter'), box = document.getElementById('prods');
+  f.innerHTML = cats.map((c, i) => `<button type="button" aria-pressed="${i === 0}">${c}</button>`).join('');
+  const render = c => {
+    box.innerHTML = prods.filter(p => c === 'すべて' || p.c === c).map(p =>
+      `<a href="#" class="prod"><div class="ph"><img src="img/${p.i}.jpg" alt="${p.n}" loading="lazy"></div><div class="bd"><span class="cat">${p.c}</span><h3>${p.n}</h3><p>${p.d}</p><div class="acts"><span>仕様書 PDF</span><span>CADデータ</span></div></div></a>`
+    ).join('');
+  };
+  f.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    f.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    render(b.textContent);
+  });
+  render('すべて');
+}
+</script>
+</body>
+</html>

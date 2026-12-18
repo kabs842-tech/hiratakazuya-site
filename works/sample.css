@@ -1,0 +1,4 @@
+/* 作成例ページ共通：上部の「作成例です」バー */
+.sample-bar{position:relative;z-index:100;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 20px;padding:9px 16px;background:#35698f;color:#fff;font:500 13px/1.5 "Noto Sans JP",sans-serif;text-align:center}
+.sample-bar b{color:#ffd9b8}
+.sample-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px;font-weight:700;white-space:nowrap}
