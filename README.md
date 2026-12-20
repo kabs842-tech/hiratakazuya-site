@@ -10,6 +10,7 @@ css/style.css       … デザイン（色は先頭の :root で変更可能）
 js/main.js          … スマホメニュー、スクロール演出など
 images/profile.jpg  … トップの写真（背景ぼかし済み）
 images/profile-face.jpg … プロフィールの写真
+images/hero/        … トップのスライドショー写真（Unsplash・2秒ごとに切り替え）
 images/works-*.jpg  … 実績欄のサムネイル画像
 works/              … ホームページ作成例（架空の会社・店舗）
   factory.html        作成例1：中小の工場
@@ -25,6 +26,8 @@ robots.txt / sitemap.xml … 検索エンジン向けの設定（ドメイン：
 
 - **文章**: `index.html` を開き、変えたい文章を検索して書き換えます。
 - **色**: `css/style.css` 冒頭の `--primary`（青）と `--accent`（オレンジ）を変えます。
+- **料金プラン**: `index.html` の `<!-- ===== Price ===== -->` の中を書き換えます。
+- **スライドショーの写真**: `images/hero/` の画像を同じ名前で差し替えます（横長 1920×1080 推奨）。
 - **実績**: `index.html` の `<!-- ===== Works ===== -->` の中身を差し替えます。本物の実績ができたら、作成例と入れ替えるか追加してください。
 
 ## お問い合わせフォームの設定（Web3Forms・無料）
@@ -56,6 +59,6 @@ robots.txt / sitemap.xml … 検索エンジン向けの設定（ドメイン：
 
 ## 作成例の写真について
 
-`works/img/` の写真は [Unsplash](https://unsplash.com/) から取得したものです。
+`works/img/` と `images/hero/` の写真は [Unsplash](https://unsplash.com/) から取得したものです。
 Unsplash License により、商用利用を含めて無料で使用でき、クレジット表記も不要です（写真そのものを素材として販売・配布することは禁止されています）。
 お客様のサイトを実際に作るときは、お客様ご自身の写真に差し替えるのがおすすめです。

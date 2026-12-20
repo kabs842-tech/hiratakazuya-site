@@ -53,31 +53,29 @@
 
   <!-- ===== Hero ===== -->
   <section class="hero">
-    <div class="hero__inner">
-      <div class="hero__text">
-        <p class="hero__area">静岡県磐田市を中心に</p>
-        <h1 class="hero__title">
-          <span class="nowrap">「調べても出てこない」を、</span><br>
-          <span class="nowrap"><span class="marker">見つけてもらえる</span>に。</span>
-        </h1>
-        <p class="hero__lead">
-          中小企業・店舗・士業・個人事業主さまの<br class="pc">ホームページ制作と、業務でのAI活用をサポートします。
-        </p>
-        <div class="hero__btns">
-          <a href="#contact" class="btn btn--primary">まずは気軽に相談する</a>
-          <a href="#service" class="btn btn--ghost">サービスを見る</a>
-        </div>
-      </div>
-      <div class="hero__visual">
-        <div class="hero__photo">
-          <img src="images/profile.jpg" alt="パソコンに向かって作業する平田和也" width="988" height="1108">
-        </div>
-        <div class="hero__badge">
-          <span>公務員の<br>経験を活かし</span>
-          <strong>実務目線で<br>サポート</strong>
-        </div>
-      </div>
+    <div class="hero__slides" aria-hidden="true">
+      <img src="images/hero/hero-1.jpg" alt="" class="is-active" width="1920" height="1080">
+      <img src="images/hero/hero-2.jpg" alt="" width="1920" height="1080">
+      <img src="images/hero/hero-3.jpg" alt="" width="1920" height="1080">
+      <img src="images/hero/hero-4.jpg" alt="" width="1920" height="1080">
+      <img src="images/hero/hero-5.jpg" alt="" width="1920" height="1080">
     </div>
+    <div class="hero__inner">
+      <p class="hero__area">静岡県磐田市を中心に ／ Web制作 × AI活用</p>
+      <h1 class="hero__title">
+        <span class="nowrap">「調べても出てこない」を、</span><br>
+        <span class="nowrap"><span class="marker">見つけてもらえる</span>に。</span>
+      </h1>
+      <p class="hero__lead">
+        中小企業・店舗・士業・個人事業主さまの<br class="pc">ホームページ制作と、業務でのAI活用をサポートします。
+      </p>
+      <div class="hero__btns">
+        <a href="#contact" class="btn btn--primary">まずは気軽に相談する</a>
+        <a href="#price" class="btn btn--glass">料金プランを見る</a>
+      </div>
+      <p class="hero__badge">公務員の経験を活かし、<br class="sp">実務目線でサポートします</p>
+    </div>
+    <div class="hero__dots" aria-hidden="true"><span class="is-active"></span><span></span><span></span><span></span><span></span></div>
   </section>
 
   <!-- ===== Message ===== -->
@@ -238,23 +236,77 @@
     <div class="container">
       <div class="sec-head">
         <p class="sec-head__en">Price</p>
-        <h2 class="sec-head__ja">料金</h2>
+        <h2 class="sec-head__ja">ホームページ制作 料金プラン</h2>
+        <p class="sec-head__desc">初期費用をおさえて、公開後の保守・更新まで月額でまるごとお任せ</p>
       </div>
-      <div class="price">
-        <div class="price__card">
-          <h3>ホームページ制作・保守</h3>
-          <p class="price__value">要相談</p>
-          <p>ページ数や掲載内容、更新の頻度などをお伺いしたうえで、お見積りをご提示します。</p>
+      <div class="plans">
+        <article class="plan">
+          
+          <div class="plan__body">
+            <h3 class="plan__name">ライト</h3>
+            <p class="plan__target">小さな店舗・開業したての方に</p>
+            <p class="plan__price"><span>月額</span><strong>4,980</strong><span>円</span></p>
+            <p class="plan__init">初期費用 <b>19,800円</b></p>
+            <dl class="plan__list"><div><dt>ページ数</dt><dd>1ページ</dd></div><div><dt>保守（SSL・バックアップ）</dt><dd>込み</dd></div><div><dt>文章・画像の差し替え</dt><dd>月1回</dd></div><div><dt>Googleマップ掲載の初期設定</dt><dd class="none">—</dd></div><div><dt>お知らせ・ブログ更新代行</dt><dd class="none">—</dd></div><div><dt>Googleマップへの投稿代行</dt><dd class="none">—</dd></div><div><dt>アクセスレポート</dt><dd class="none">—</dd></div></dl>
+          </div>
+        </article>
+        <article class="plan plan--fav">
+          <p class="plan__ribbon">いちばん人気・おすすめ</p>
+          <div class="plan__body">
+            <h3 class="plan__name">スタンダード</h3>
+            <p class="plan__target">店舗・士業・個人事業主の方に</p>
+            <p class="plan__price"><span>月額</span><strong>8,800</strong><span>円</span></p>
+            <p class="plan__init">初期費用 <b>39,800円</b></p>
+            <dl class="plan__list"><div><dt>ページ数</dt><dd>5ページまで</dd></div><div><dt>保守（SSL・バックアップ）</dt><dd>込み</dd></div><div><dt>文章・画像の差し替え</dt><dd>月3回</dd></div><div><dt>Googleマップ掲載の初期設定</dt><dd>込み</dd></div><div><dt>お知らせ・ブログ更新代行</dt><dd class="none">—</dd></div><div><dt>Googleマップへの投稿代行</dt><dd class="none">—</dd></div><div><dt>アクセスレポート</dt><dd class="none">—</dd></div></dl>
+          </div>
+        </article>
+        <article class="plan">
+          
+          <div class="plan__body">
+            <h3 class="plan__name">サポートプラス</h3>
+            <p class="plan__target">更新もお任せして集客に力を入れたい方に</p>
+            <p class="plan__price"><span>月額</span><strong>14,800</strong><span>円</span></p>
+            <p class="plan__init">初期費用 <b>39,800円</b></p>
+            <dl class="plan__list"><div><dt>ページ数</dt><dd>5ページ＋お知らせ欄</dd></div><div><dt>保守（SSL・バックアップ）</dt><dd>込み</dd></div><div><dt>文章・画像の差し替え</dt><dd>月5回</dd></div><div><dt>Googleマップ掲載の初期設定</dt><dd>込み</dd></div><div><dt>お知らせ・ブログ更新代行</dt><dd>月2本</dd></div><div><dt>Googleマップへの投稿代行</dt><dd>月2回</dd></div><div><dt>アクセスレポート</dt><dd>3ヶ月に1回</dd></div></dl>
+          </div>
+        </article>
+      </div>
+      <p class="plans__note">※ドメイン代・サーバー代は別途（実費）となります。　※表示価格はすべて税別です。</p>
+
+      <h3 class="terms__title">全プラン共通のご案内</h3>
+      <div class="terms">
+        <div class="term">
+          <h4>最低契約期間は12ヶ月</h4>
+          <p>13ヶ月目以降は1ヶ月ごとの自動更新です。年払いなら2ヶ月分を割引します。</p>
         </div>
-        <div class="price__card">
+        <div class="term">
+          <h4>ご解約後も安心</h4>
+          <p>ドメインは無料でお渡しします。サイトのデータ一式は30,000円でお渡しできます。契約の「出口」を最初に決めているので、安心してお申し込みいただけます。</p>
+        </div>
+        <div class="term">
+          <h4>更新はすべて代行します</h4>
+          <p>表示が速く安全な作りのため、お客さまご自身で編集する仕組みはありません。文章や画像の差し替えはすべてこちらで代行します（1回30分以内が目安）。ページの追加は1ページ15,000円です。</p>
+        </div>
+        <div class="term">
+          <h4>期間中の途中解約</h4>
+          <p>12ヶ月以内のご解約は、残りの月数分の月額の50%を申し受けます。</p>
+        </div>
+      </div>
+
+      <div class="notice">
+        <h4>治療院・医療系・士業のお客さまへ</h4>
+        <p>整体・鍼灸などの治療院や医療系、弁護士などの士業には、広告に関する法令やガイドラインがあり、ホームページに書ける内容が制限される場合があります。ご依頼をお受けする前に、業種ごとの決まりを確認したうえで制作内容をご提案します。</p>
+      </div>
+
+      <div class="price-ai">
+        <div>
           <h3>AI活用研修・講座</h3>
-          <p class="price__value">要相談</p>
-          <p class="price__note">1回 1〜2時間が目安</p>
-          <p>人数や形式（対面・オンライン）、内容に応じてお見積りします。</p>
+          <p>1回 1〜2時間が目安。人数や形式（対面・オンライン）、内容に応じてお見積りします。</p>
         </div>
+        <p class="price-ai__value">要相談</p>
       </div>
+
       <p class="price__free">ご相談・お見積りは<strong>無料</strong>です</p>
-      <p class="price__foot">ご予算に合わせたご提案も可能です。まずはお気軽にご相談ください。</p>
     </div>
   </section>
 
@@ -347,6 +399,10 @@
           <p>はい。磐田市を中心に活動していますが、メールやオンラインでのやり取りで、エリアを問わず対応可能です。</p>
         </details>
         <details class="faq__item">
+          <summary>自分でホームページを更新できますか？</summary>
+          <p>表示が速く安全な作りにしているため、お客さまご自身で編集する仕組みはありません。そのかわり、文章や画像の差し替えはプランの回数内ですべてこちらで代行します。</p>
+        </details>
+        <details class="faq__item">
           <summary>公開後の更新もお願いできますか？</summary>
           <p>はい。保守・更新も承っております。内容や頻度に応じてご相談ください。</p>
         </details>
@@ -356,7 +412,7 @@
         </details>
         <details class="faq__item">
           <summary>料金はどのくらいかかりますか？</summary>
-          <p>内容によって異なるため、お見積りでご提示しています。ご予算がお決まりの場合は、その範囲でできることをご提案します。</p>
+          <p>ホームページは月額4,980円（税別）からのプランをご用意しています。詳しくは<a href="#price" class="text-link">料金プラン</a>をご覧ください。AI研修は内容に応じてお見積りします。</p>
         </details>
       </div>
     </div>

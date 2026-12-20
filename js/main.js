@@ -28,9 +28,23 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  // Hero slideshow (2秒ごとに切り替え)
+  var slides = document.querySelectorAll('.hero__slides img');
+  var dots = document.querySelectorAll('.hero__dots span');
+  if (slides.length > 1) {
+    var cur = 0;
+    setInterval(function () {
+      slides[cur].classList.remove('is-active');
+      if (dots[cur]) dots[cur].classList.remove('is-active');
+      cur = (cur + 1) % slides.length;
+      slides[cur].classList.add('is-active');
+      if (dots[cur]) dots[cur].classList.add('is-active');
+    }, 2000);
+  }
+
   // Fade-in on scroll
   var targets = document.querySelectorAll(
-    '.sec-head, .message, .service, .work, .price__card, .flow__item, .profile, .faq__item, .form'
+    '.sec-head, .message, .service, .work, .plan, .term, .notice, .price-ai, .flow__item, .profile, .faq__item, .form'
   );
   targets.forEach(function (el) { el.classList.add('fade'); });
   if ('IntersectionObserver' in window) {
