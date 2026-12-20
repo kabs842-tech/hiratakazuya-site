@@ -488,6 +488,8 @@ p:last-child { margin-bottom: 0; }
 }
 .price-ai h3 { font-size: 1.2rem; margin-bottom: .3em; }
 .price-ai p { margin: 0; color: var(--ink-soft); font-size: .9rem; }
+.price-ai__value small { font-size: .5em; margin: 0 .15em; }
+.price-ai p.price-ai__note { margin-top: .5em; font-size: .8rem; }
 .price-ai__value { font-family: var(--font-head); font-size: 1.8rem !important; font-weight: 700; color: var(--primary) !important; white-space: nowrap; }
 @media (max-width: 600px) { .price-ai { flex-direction: column; align-items: flex-start; } }
 
