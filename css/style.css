@@ -131,6 +131,7 @@ p:last-child { margin-bottom: 0; }
   transition: color .2s, background .2s;
 }
 .nav a:hover { color: var(--primary); }
+.nav a.nav__monitor { color: #c46a2b; font-weight: 700; }
 .nav a.nav__cta { background: var(--primary); color: var(--white); padding: .55em 1.3em; margin-left: 8px; }
 .nav a.nav__cta:hover { background: var(--primary-dark); color: var(--white); }
 
@@ -225,6 +226,7 @@ p:last-child { margin-bottom: 0; }
   margin-bottom: 1.4em;
   backdrop-filter: blur(6px);
 }
+.hero__title .hero__area { display: table; margin-bottom: 1.2em; text-shadow: none; line-height: 1.6; }
 .hero__title {
   font-size: clamp(1.6rem, 4vw, 3rem);
   line-height: 1.55;
@@ -238,6 +240,19 @@ p:last-child { margin-bottom: 0; }
   background: linear-gradient(transparent 64%, rgba(227, 160, 106, .55) 64%);
   color: var(--white);
 }
+.hero__monitor {
+  display: inline-flex; align-items: center; gap: .6em;
+  margin-bottom: 1.2em;
+  padding: .45em 1.2em .45em .5em;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--white);
+  font-size: .9rem; font-weight: 700;
+  box-shadow: 0 8px 24px rgba(227, 160, 106, .4);
+  transition: transform .2s;
+}
+.hero__monitor:hover { transform: translateY(-2px); }
+.hero__monitor b { background: var(--white); color: #c46a2b; border-radius: 999px; padding: .1em .8em; }
 .hero__lead { color: rgba(255, 255, 255, .85); font-size: 1.02rem; margin-bottom: 2.2em; }
 .hero__btns { display: flex; flex-wrap: wrap; gap: 14px; }
 .btn--glass { border: 2px solid rgba(255, 255, 255, .7); color: var(--white); background: rgba(255, 255, 255, .08); backdrop-filter: blur(6px); }
@@ -478,6 +493,37 @@ p:last-child { margin-bottom: 0; }
 }
 .price__free strong { color: #c9783c; font-size: 1.3em; margin: 0 .1em; }
 .text-link { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ===========================
+   Monitor
+   =========================== */
+.monitor { background: linear-gradient(135deg, #fdf1e6 0%, #f6e4d4 100%); }
+.monitor__box { background: var(--white); border-radius: 24px; box-shadow: var(--shadow); overflow: hidden; border: 3px solid var(--accent); }
+.monitor__head { text-align: center; padding: clamp(36px, 6vw, 56px) 24px 32px; background: repeating-linear-gradient(-45deg, #fff8f1 0 14px, #fff 14px 28px); }
+.monitor__en { font-family: var(--font-head); color: var(--accent); font-weight: 700; letter-spacing: .2em; margin: 0; }
+.monitor__title { font-size: clamp(1.6rem, 3.4vw, 2.3rem); letter-spacing: .08em; margin: .2em 0 .5em; }
+.monitor__catch { font-family: var(--font-head); font-weight: 700; font-size: clamp(1.15rem, 2.6vw, 1.6rem); margin-bottom: .8em; }
+.monitor__zero { display: inline-flex; align-items: baseline; gap: .4em; margin: 0 .3em; }
+.monitor__zero s { font-size: .6em; color: var(--ink-soft); }
+.monitor__zero strong { font-size: 2.2em; color: #d0663a; line-height: 1; }
+.monitor__lead { color: var(--ink-soft); font-size: .95rem; margin: 0; }
+.monitor__grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 0; border-top: 1px dashed var(--line); }
+.monitor__col { padding: 32px clamp(24px, 4vw, 44px) 36px; }
+.monitor__col + .monitor__col { border-left: 1px dashed var(--line); background: #fffcf8; }
+.monitor__col h3 { font-size: 1.15rem; margin-bottom: 1em; }
+.monitor__list { margin: 0; padding: 0; list-style: none; counter-reset: m; display: grid; gap: 14px; }
+.monitor__list li { counter-increment: m; position: relative; padding-left: 2.6em; font-size: .9rem; color: var(--ink-soft); line-height: 1.75; }
+.monitor__list li::before { content: counter(m); position: absolute; left: 0; top: 0; width: 1.9em; height: 1.9em; border-radius: 50%; background: var(--accent); color: var(--white); display: grid; place-items: center; font-weight: 700; font-family: var(--font-head); }
+.monitor__list b { display: block; color: var(--ink); font-size: 1rem; }
+.monitor__review { margin: 18px 0 0; font-size: .82rem; color: var(--ink-soft); background: var(--tint); border-radius: 10px; padding: .8em 1em; }
+.monitor__col--cta .check-list { font-size: .92rem; margin-bottom: 24px; }
+.monitor__btn { width: 100%; background: var(--accent); box-shadow: 0 8px 20px rgba(227, 160, 106, .35); }
+.monitor__btn:hover { background: #cf8a51; }
+.monitor__note { font-size: .78rem; color: var(--ink-soft); margin: 12px 0 0; }
+@media (max-width: 860px) {
+  .monitor__grid { grid-template-columns: 1fr; }
+  .monitor__col + .monitor__col { border-left: 0; border-top: 1px dashed var(--line); }
+}
 
 /* ===========================
    Flow

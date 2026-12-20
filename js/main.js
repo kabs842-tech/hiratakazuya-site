@@ -44,7 +44,7 @@
 
   // Fade-in on scroll
   var targets = document.querySelectorAll(
-    '.sec-head, .message, .service, .work, .plan, .term, .notice, .price-ai, .flow__item, .profile, .faq__item, .form'
+    '.sec-head, .message, .service, .work, .plan, .term, .notice, .price-ai, .monitor__box, .flow__item, .profile, .faq__item, .form'
   );
   targets.forEach(function (el) { el.classList.add('fade'); });
   if ('IntersectionObserver' in window) {
