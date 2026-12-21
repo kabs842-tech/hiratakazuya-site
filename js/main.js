@@ -44,7 +44,7 @@
 
   // Fade-in on scroll
   var targets = document.querySelectorAll(
-    '.sec-head, .message, .service, .work, .plan, .term, .notice, .price-ai, .monitor__box, .flow__item, .profile, .faq__item, .form'
+    '.sec-head, .message, .service, .ai-link, .work, .plan, .term, .notice, .price-ai, .monitor__box, .flow__item, .profile, .faq__item, .form'
   );
   targets.forEach(function (el) { el.classList.add('fade'); });
   if ('IntersectionObserver' in window) {
@@ -61,6 +61,11 @@
   // Contact form (Web3Forms)
   var form = document.getElementById('contact-form');
   if (form) {
+    // AI活用研修講師ページから来た場合は、ご相談の種類を選択しておく
+    if (/[?&]type=ai\b/.test(location.search)) {
+      var aiChoice = form.querySelector('input[value="AI活用研修講師の依頼"]');
+      if (aiChoice) aiChoice.checked = true;
+    }
     var errBox = document.getElementById('form-error');
     var btn = document.getElementById('form-btn');
     var done = document.getElementById('form-done');
